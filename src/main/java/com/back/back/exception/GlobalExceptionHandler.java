@@ -21,7 +21,7 @@ public class GlobalExceptionHandler {
         });
 
 
-        return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(erros);
+        return ResponseEntity.status(exception.getStatusCode()).body(erros);
     }
 
 }
